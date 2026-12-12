@@ -3,7 +3,7 @@
 # Orari Mediterraneabus
 App android per la visualizzazione degli orari della Mediterraneabus
 
-[![License](https://img.shields.io/github/license/Fast0n/mediterraneabus-api)](https://github.com/Fast0n/Mediterraneabus/blob/master/LICENSE) ![GitHub release (latest by date)](https://img.shields.io/github/v/release/fast0n/Mediterraneabus?style=social) [![GitHub Releases](https://img.shields.io/github/downloads/fast0n/Mediterraneabus/total?style=social)](https://github.com/Fast0n/Mediterraneabus/releases) [![Build Status](https://travis-ci.org/Fast0n/WifiView.svg?branch=master)](https://travis-ci.org/Fast0n/WifiView)
+[![License](https://img.shields.io/github/license/Fast0n/mediterraneabus-api)](https://github.com/Fast0n/Mediterraneabus/blob/master/LICENSE) ![GitHub release (latest by date)](https://img.shields.io/github/v/release/fast0n/Mediterraneabus?style=social) [![GitHub Releases](https://img.shields.io/github/downloads/fast0n/Mediterraneabus/total?style=social)](https://github.com/Fast0n/Mediterraneabus/releases)
  
 
 ## Download
